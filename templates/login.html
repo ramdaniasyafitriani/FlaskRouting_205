@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <title>Blue Login Form</title>
+   <style>
+      body {
+         font-family: 'Segoe UI', sans-serif;
+         background: linear-gradient(135deg, #c2e9fb, #a1c4fd);
+         display: flex;
+         justify-content: center;
+         align-items: center;
+         height: 100vh;
+         margin: 0;
+      }
+      .login-container {
+         background: linear-gradient(135deg, #667eea, #764ba2);
+         padding: 30px;
+         border-radius: 15px;
+         box-shadow: 0 0 20px rgba(0,0,0,0.2);
+         width: 320px;
+         color: #fff;
+         text-align: center;
+      }
+      h2 {
+         margin-bottom: 20px;
+         font-size: 24px;
+         color: #e0f7fa;
+      }
+      label {
+         display: block;
+         margin-bottom: 10px;
+         font-weight: bold;
+         color: #e3f2fd;
+      }
+      input[type="text"] {
+         width: 100%;
+         padding: 10px;
+         margin-bottom: 20px;
+         border: none;
+         border-radius: 8px;
+         background-color: #e3f2fd;
+         color: #333;
+         font-size: 16px;
+      }
+      input[type="submit"] {
+         width: 100%;
+         padding: 10px;
+         background-color: #42a5f5;
+         color: white;
+         border: none;
+         border-radius: 8px;
+         cursor: pointer;
+         font-size: 16px;
+         font-weight: bold;
+         transition: background-color 0.3s ease;
+      }
+      input[type="submit"]:hover {
+         background-color: #1e88e5;
+      }
+   </style>
+</head>
+<body>
+   <div class="login-container">
+      <h2>🌌 Hello Explorer 🌌</h2>
+      <form action="{{ url_for('login') }}" method="post">
+         <label for="nm">Enter Your Name:</label>
+         <input type="text" name="nm" id="nm" required />
+         <input type="submit" value="Submit" />
+      </form>
+   </div>
+</body>
+</html>

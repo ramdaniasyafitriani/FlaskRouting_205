@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <title>Login Success</title>
+   <style>
+      body {
+         font-family: 'Segoe UI', sans-serif;
+         background: linear-gradient(135deg, #89f7fe, #66a6ff);
+         display: flex;
+         justify-content: center;
+         align-items: center;
+         height: 100vh;
+         margin: 0;
+      }
+      .success-box {
+         background: white;
+         padding: 40px;
+         border-radius: 15px;
+         box-shadow: 0 0 25px rgba(0,0,0,0.2);
+         text-align: center;
+         animation: fadeIn 0.6s ease-in-out;
+         width: 350px;
+      }
+      h1 {
+         font-size: 28px;
+         margin-bottom: 20px;
+         color: #1e88e5;
+      }
+      p {
+         font-size: 18px;
+         margin-bottom: 10px;
+         color: #555;
+      }
+      @keyframes fadeIn {
+         from { opacity: 0; transform: translateY(-20px); }
+         to { opacity: 1; transform: translateY(0); }
+      }
+      .btn {
+         display: inline-block;
+         margin-top: 20px;
+         padding: 10px 20px;
+         background-color: #42a5f5;
+         color: white;
+         border-radius: 8px;
+         text-decoration: none;
+         font-weight: bold;
+         transition: background-color 0.3s ease;
+      }
+      .btn:hover {
+         background-color: #1e88e5;
+      }
+   </style>
+</head>
+<body>
+   <div class="success-box">
+      <h1>👨‍💻 Hello {{ name }}!</h1>
+      <p>Welcome to the grid. All protocols unlocked.</p>
+      <p>Initiate your mission.</p>
+      <a href="{{ url_for('index') }}" class="btn">🔙 Back to Terminal</a>
+   </div>
+</body>
+</html>
